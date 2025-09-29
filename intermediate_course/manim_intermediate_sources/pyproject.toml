@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "manim-intermediate-sources"
+version = "0.1.0"
+description = ""
+authors = ["Abhijit Bandyopadhyay <abhijitb@gmail.com>"]
+readme = "README.md"
+packages = [{include = "manim_intermediate_sources"}]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.13"
+numpy = ">=1.16,<2"
+matplotlib = "^3.9.2"
+manim = ">=0.18.1"
+moderngl = ">=5.10.0"
+colour = ">=0.1.5"
+scipy = ">=1.14.1"
+PyYAML = "^6.0"
+stable-ts = { version ="^2.6.2", optional = true }
+gTTS = { version = "^2.2.4", optional = true }
+setuptools = "^65.5.0"
+
+[tool.poetry.group.dev.dependencies]
+jupyter = "^1.1.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
